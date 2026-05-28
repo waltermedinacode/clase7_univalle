@@ -1,2 +1,1 @@
-# clase7_univalle
-# clase7_univalle
+# Preferencias de usuario y recycler view
